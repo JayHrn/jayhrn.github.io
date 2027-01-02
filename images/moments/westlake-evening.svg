@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="mistSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b9d7ea"/>
+      <stop offset="55%" stop-color="#e3f0f7"/>
+      <stop offset="100%" stop-color="#f7efe5"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d7e8f0"/>
+      <stop offset="100%" stop-color="#87adc4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#mistSky)"/>
+  <!-- Soft sun through Jiangnan mist -->
+  <circle cx="240" cy="168" r="44" fill="#fff7e6" opacity="0.85"/>
+  <!-- Layered ink-wash misty hills -->
+  <path d="M0 300 Q150 225 320 270 T680 245 L800 265 L800 325 L0 325 Z" fill="#9fb9c9" opacity="0.55"/>
+  <path d="M0 318 Q210 262 430 296 T800 278 L800 332 L0 332 Z" fill="#7092a8" opacity="0.72"/>
+  <!-- Minimalist Pagoda silhouette on distant hill -->
+  <g fill="#466275" opacity="0.85">
+    <polygon points="564,228 552,240 576,240"/>
+    <polygon points="564,238 548,252 580,252"/>
+    <polygon points="564,250 544,265 584,265"/>
+    <rect x="554" y="265" width="20" height="24"/>
+  </g>
+  <!-- West Lake calm water -->
+  <rect y="328" width="800" height="172" fill="url(#water)"/>
+  <!-- Arched stone bridge -->
+  <path d="M120 340 Q210 295 300 340 L300 350 L120 350 Z" fill="#4f6b7d" opacity="0.85"/>
+  <path d="M174 348 Q210 316 246 348 Z" fill="#cde1ec"/>
+  <!-- Subtle water ripples -->
+  <g stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.45">
+    <line x1="175" y1="378" x2="265" y2="378"/>
+    <line x1="485" y1="398" x2="605" y2="398"/>
+    <line x1="330" y1="425" x2="430" y2="425"/>
+  </g>
+  <text x="34" y="468" fill="#234154" opacity="0.72" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="14" letter-spacing="2">HANGZHOU · WEST LAKE MIST</text>
+</svg>

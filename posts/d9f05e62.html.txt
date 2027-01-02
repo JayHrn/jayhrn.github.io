@@ -1,0 +1,169 @@
+1:"$Sreact.fragment"
+2:I[41823,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"MotionProvider"]
+3:I[50022,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"PreferencesProvider"]
+4:I[92829,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"RouteProgressBar"]
+5:I[37324,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"SiteSignatureGuard"]
+6:I[87772,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"AmbientCanvas"]
+7:I[76154,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"DynamicIsland"]
+8:I[66185,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"LiquidToast"]
+9:I[9766,[],""]
+a:I[1212,["2283","static/chunks/2283-94f39d184527d45d.js","6397","static/chunks/app/template-a8e96323679fd9ef.js"],"default"]
+b:I[98924,[],""]
+c:I[86040,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","5259","static/chunks/5259-c74b616f5b891882.js","2636","static/chunks/2636-5d790217368570ab.js","4345","static/chunks/app/not-found-224938d64ad3fba5.js"],"NotFoundView"]
+d:I[72636,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","2636","static/chunks/2636-5d790217368570ab.js","5858","static/chunks/app/posts/%5Bslug%5D/page-3721ba7bb48fac18.js"],"FooterSection"]
+e:I[14992,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"MacDock"]
+f:I[38337,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","7177","static/chunks/app/layout-d7195873fc66afd7.js"],"CommandPaletteLoader"]
+13:I[57150,[],""]
+:HL["/_next/static/css/230f3449c99023f7.css","style"]
+:HL["/_next/static/css/5446c99084300af8.css","style"]
+0:{"P":null,"b":"g_lGuhSSozARTQcd_l1Ho","p":"","c":["","posts","d9f05e62.html"],"i":false,"f":[[["",{"children":["posts",{"children":[["slug","d9f05e62.html","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/230f3449c99023f7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","data-theme-engine":"lumen","data-lumen-version":"2.2.0","data-lumen-author":"JayHrn","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var d=document.documentElement,t=localStorage.getItem('lumen-theme')||localStorage.getItem('jayhrn-theme')||'system';d.classList.toggle('dark',t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme:dark)').matches));var s=localStorage.getItem('lumen-surface')||localStorage.getItem('jayhrn-surface');var mode=s==='frosted'||('liquid'==='frosted'&&!s)?'frosted':'liquid';d.dataset.surface=mode;d.dataset.lumenSurface=mode}catch(e){}})();"}}]}],["$","body",null,{"className":"min-h-screen antialiased selection:bg-blue-500/20","children":["$","$L2",null,{"children":["$","$L3",null,{"defaults":{"theme":"system","surface":"liquid","accent":"apple-blue","locale":"zh","soundEnabled":false},"children":["$","div",null,{"className":"relative min-h-screen overflow-x-clip","children":[["$","$L4",null,{}],["$","$L5",null,{"name":"JayHrn","themeName":"Lumen","license":"CC BY-NC-SA 4.0","siteUrl":"https://jayhrn.github.io"}],["$","$L6",null,{}],["$","$L7",null,{"site":{"name":"JayHrn","avatarUrl":"/images/avatar.jpg","email":"jayhrne@gmail.com","mottoPrimary":{"zh":"追风赶月，心向阳开","en":"Chasing wind and moon, heart facing the sun"},"location":{"city":{"zh":"南京 · 江宁","en":"Jiangning, Nanjing"}}}}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":[],"notFound":[["$","main",null,{"className":"relative z-10 min-h-screen","children":[["$","$Lc",null,{"recentPosts":[{"abbrlink":"d9f05e62","url":"/posts/d9f05e62.html","title":"Lumen 新手入门（三）：液态玻璃质感调优、代码保护与免费上线部署指南","date":"2027-01-02 15:40:00","category":"Lumen 教程","readingMinutes":4},{"abbrlink":"c4d81a3f","url":"/posts/c4d81a3f.html","title":"Lumen 新手入门（二）：Markdown 写作进阶、永久短链与独立 YAML 子页定制","date":"2027-01-02 10:20:00","category":"Lumen 教程","readingMinutes":4},{"abbrlink":"b7e24c10","url":"/posts/b7e24c10.html","title":"Lumen 新手入门（一）：从克隆启动到 10 分钟配好你的个人主页","date":"2027-01-01 20:15:00","category":"Lumen 教程","readingMinutes":4},{"abbrlink":"a1c8e402","url":"/posts/a1c8e402.html","title":"Lumen 主题设计与配置手记：一座安静而克制的数字花园","date":"2026-12-30 20:30:00","category":"站点手记","readingMinutes":4},{"abbrlink":"b4f2d819","url":"/posts/b4f2d819.html","title":"岁末冬晴：在玄武湖畔等一场橘色日落","date":"2026-12-28 17:52:06","category":"城南旧事","readingMinutes":3},{"abbrlink":"c7e9a314","url":"/posts/c7e9a314.html","title":"雨落江南时，石板路会记住脚步声","date":"2026-12-25 16:12:40","category":"行路散记","readingMinutes":3}],"totalPostCount":13,"themeName":"Lumen"}],["$","$Ld",null,{"site":{"name":"JayHrn","email":"jayhrne@gmail.com","githubUrl":"https://github.com/JayHrn","siteLaunchDate":"2022-06-05T00:00:00+08:00","license":"CC BY-NC-SA 4.0","themeName":"Lumen","themeUrl":"https://jayhrn.github.io","siteUrl":"https://jayhrn.github.io","footerBadge":{"zh":"Crafted in Nanjing · 全部服务运行正常","en":"Crafted in Nanjing · All Systems Operational"},"location":{"city":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:children:props:children:3:props:site:location:city","country":{"zh":"中国","en":"China"},"timezoneLabel":"UTC+8","lat":31.937385,"lng":118.793823,"amapUrl":"https://uri.amap.com/marker?position=118.793823,31.937385&name=JayHrn","dayGreeting":{"zh":"南京晴昼 · 编码时光","en":"Daytime in Nanjing"},"nightGreeting":{"zh":"南京静夜 · 沉淀灵感","en":"Quiet night in Nanjing"}},"footer":{"copyrightRange":"2022 – 2027","madeWithPrefix":"Developed with","madeWithSuffix":"forever"}},"showContactCard":false}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{"themeName":"Lumen","themeUrl":"https://jayhrn.github.io"}],["$","$Lf",null,{"initialEmail":"jayhrne@gmail.com","initialGithubUrl":"https://github.com/JayHrn"}]]}]}]}]}]]}]]}],{"children":["posts",["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","d9f05e62.html","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+15:I[24431,[],"OutletBoundary"]
+17:I[15278,[],"AsyncMetadataOutlet"]
+19:I[24431,[],"ViewportBoundary"]
+1b:I[24431,[],"MetadataBoundary"]
+1c:"$Sreact.suspense"
+10:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L14",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5446c99084300af8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L15",null,{"children":["$L16",["$","$L17",null,{"promise":"$@18"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L19",null,{"children":"$L1a"}],null],["$","$L1b",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1c",null,{"fallback":null,"children":"$L1d"}]}]}]]}]
+1f:I[30235,["2283","static/chunks/2283-94f39d184527d45d.js","4702","static/chunks/4702-5d54f54f4fde96e0.js","2085","static/chunks/2085-c7b1f7448e293d64.js","1201","static/chunks/1201-7def9037826b99fb.js","5259","static/chunks/5259-c74b616f5b891882.js","2636","static/chunks/2636-5d790217368570ab.js","5858","static/chunks/app/posts/%5Bslug%5D/page-3721ba7bb48fac18.js"],"ArticleReader"]
+1e:T5ea,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://jayhrn.github.io/posts/d9f05e62.html"},"headline":"Lumen 新手入门（三）：液态玻璃质感调优、代码保护与免费上线部署指南","description":"从定制 lumen-* 液态玻璃光学样式与品牌色板，到理解混淆压缩构建链路，最后带你用 GitHub Pages、Vercel 或自托管服务器完成零门槛上线。","image":"https://jayhrn.github.io/opengraph-image","datePublished":"2027-01-02T15:40:00+08:00","dateModified":"2027-01-02T15:40:00+08:00","wordCount":1169,"timeRequired":"PT4M","articleSection":"Lumen 教程","keywords":"Lumen, 新手教程, 液态玻璃, 部署指南","url":"https://jayhrn.github.io/posts/d9f05e62.html","inLanguage":"zh-CN","author":{"@type":"Person","name":"JayHrn","alternateName":"韩健","url":"https://jayhrn.github.io","image":"https://jayhrn.github.io/images/avatar.jpg"},"publisher":{"@type":"Person","name":"JayHrn","url":"https://jayhrn.github.io","image":"https://jayhrn.github.io/images/avatar.jpg"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jayhrn.github.io/"},{"@type":"ListItem","position":2,"name":"文章","item":"https://jayhrn.github.io/posts"},{"@type":"ListItem","position":3,"name":"Lumen 新手入门（三）：液态玻璃质感调优、代码保护与免费上线部署指南","item":"https://jayhrn.github.io/posts/d9f05e62.html"}]}]}20:T37c7,<div class="lumen-callout lumen-callout-tip"><div class="lumen-callout-title">TIP · 技巧</div><div class="lumen-callout-body"><p>欢迎来到 <strong>Lumen 新手入门系列</strong> 的收官篇！读完本篇后，你不仅可以随心调校整套 <code>lumen-*</code> 液态玻璃材质体系，还能在 5 分钟内把站点零成本发布到全球 CDN。</p>
+</div></div>
+<h2 id="一认识-lumen--模块化样式引擎"><span>一、认识 <code>lumen-*</code> 模块化样式引擎</span><a class="lumen-heading-anchor" href="#一认识-lumen--模块化样式引擎" aria-label="Jump to section">#</a></h2>
+<p>从 <strong>Lumen v2.2</strong> 起，整套主题样式被清晰拆分为四份职责独立的 <code>lumen-*.css</code> 样式表，位于 <code>src/styles/</code> 目录：</p>
+<div class="lumen-table-wrap"><table>
+<thead>
+<tr>
+<th align="left">样式文件</th>
+<th align="left">职责说明</th>
+<th align="left">核心自定义类名 / 变量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><code>src/styles/lumen-tokens.css</code></td>
+<td align="left">全局色彩语义、字体栈、微细滚动条与交互控件</td>
+<td align="left"><code>--lumen-*</code>、<code>.lumen-input</code>、<code>.lumen-scroll</code>、<code>.lumen-cv-section</code></td>
+</tr>
+<tr>
+<td align="left"><code>src/styles/lumen-glass.css</code></td>
+<td align="left"><strong>Apple 级液态玻璃与磨砂双材质光学引擎</strong></td>
+<td align="left"><code>.lumen-glass</code>、<code>.lumen-glass-dock</code>、<code>.lumen-glass-modal</code>、<code>.lumen-surface</code></td>
+</tr>
+<tr>
+<td align="left"><code>src/styles/lumen-motion.css</code></td>
+<td align="left">跑马灯、环境极光球与呼吸脉冲关键帧（含减动效适配）</td>
+<td align="left"><code>.lumen-marquee-left</code>、<code>.lumen-animate-orb</code>、<code>.lumen-pulse</code></td>
+</tr>
+<tr>
+<td align="left"><code>src/styles/lumen-prose.css</code></td>
+<td align="left">博客文章与长文页专属杂志排版与代码高亮</td>
+<td align="left"><code>.lumen-prose</code>、<code>.lumen-callout</code>、<code>.lumen-code-window</code>、<code>.lumen-table-wrap</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="如何微调液态玻璃通透度与边缘高光"><span>如何微调液态玻璃通透度与边缘高光？</span><a class="lumen-heading-anchor" href="#如何微调液态玻璃通透度与边缘高光" aria-label="Jump to section">#</a></h3>
+<p>打开 <code>src/styles/lumen-glass.css</code>，顶部集中定义了浅色与暗黑模式下的光学参数。例如你想让灵动岛和底部 Dock 更通透或更柔和，只需调整对应 CSS 变量：</p>
+<div class="lumen-code-window" data-lang="CSS"><div class="lumen-code-header"><div class="lumen-code-dots"><span></span><span></span><span></span></div><span class="lumen-code-lang">CSS</span><button type="button" class="lumen-code-copy-btn">Copy</button></div><pre><code class="hljs language-css"><span class="hljs-selector-pseudo">:root</span> {
+  <span class="hljs-comment">/* 浮层液态玻璃三段渐变底色（降低 alpha 值更通透，提高则文字对比度更强） */</span>
+  <span class="hljs-attr">--lumen-glass-bg-top</span>: <span class="hljs-built_in">rgba</span>(<span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">0.80</span>);
+  <span class="hljs-attr">--lumen-glass-bg-mid</span>: <span class="hljs-built_in">rgba</span>(<span class="hljs-number">252</span>, <span class="hljs-number">253</span>, <span class="hljs-number">255</span>, <span class="hljs-number">0.68</span>);
+  <span class="hljs-attr">--lumen-glass-bg-bot</span>: <span class="hljs-built_in">rgba</span>(<span class="hljs-number">245</span>, <span class="hljs-number">248</span>, <span class="hljs-number">255</span>, <span class="hljs-number">0.72</span>);
+
+  <span class="hljs-comment">/* 1px 菲涅尔（Fresnel）镜面边缘高光与底部焦散光晕 */</span>
+  <span class="hljs-attr">--lumen-glass-rim-1</span>: <span class="hljs-built_in">rgba</span>(<span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">0.98</span>);
+  <span class="hljs-attr">--lumen-glass-specular-top</span>: <span class="hljs-built_in">rgba</span>(<span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">0.96</span>);
+}
+</code></pre></div>
+<p>如果更偏爱沉稳克制的雾面风格，无需修改 CSS，直接在 <code>content/config/site.yaml</code> 把 <code>defaults.surface</code> 改为 <code>frosted</code> 即可默认启用「细腻磨砂」，同时访客依然可以在控制中心一键切回「液态玻璃」。</p>
+<h3 id="增改主题强调色板"><span>增改主题强调色板</span><a class="lumen-heading-anchor" href="#增改主题强调色板" aria-label="Jump to section">#</a></h3>
+<p>控制中心内置的 5 套和风低饱和强调色配置在 <code>src/data/presets.ts</code> 的 <code>ACCENT_PRESETS</code> 数组中。新增配色时请同时提供浅色模式 <code>hex</code> 与暗黑模式提亮后的 <code>hexDark</code>，确保按钮与链接均满足 WCAG AA 4.5:1+ 对比度标准。</p>
+<h2 id="二理解三条构建命令与客户端保护机制"><span>二、理解三条构建命令与客户端保护机制</span><a class="lumen-heading-anchor" href="#二理解三条构建命令与客户端保护机制" aria-label="Jump to section">#</a></h2>
+<p>Lumen 在 <code>package.json</code> 中为你准备了三种生产构建模式，按场景选用：</p>
+<div class="lumen-table-wrap"><table>
+<thead>
+<tr>
+<th align="left">命令</th>
+<th align="left">产出目录</th>
+<th align="center">是否启用混淆与压缩</th>
+<th align="left">适用部署环境</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><code>npm run build</code></td>
+<td align="left"><code>.next/</code></td>
+<td align="center">是</td>
+<td align="left">Vercel、Node.js 自托管服务器（支持完整 HTTP 安全头）</td>
+</tr>
+<tr>
+<td align="left"><code>npm run build:gh</code></td>
+<td align="left"><code>out/</code></td>
+<td align="center">是</td>
+<td align="left">GitHub Pages、Cloudflare Pages、Netlify 等纯静态托管</td>
+</tr>
+<tr>
+<td align="left"><code>npm run build:plain</code></td>
+<td align="left"><code>.next/</code></td>
+<td align="center">否</td>
+<td align="left">本地排查问题、分析包体积</td>
+</tr>
+</tbody>
+</table></div>
+<p>执行 <code>npm run build</code> 或 <code>npm run build:gh</code> 时，构建管线会自动衔接 <code>scripts/obfuscate.mjs</code>：</p>
+<div class="lumen-mermaid-wrap"><div class="lumen-code-header"><div class="lumen-code-dots"><span></span><span></span><span></span></div><span class="lumen-code-lang">MERMAID · DIAGRAM</span></div><div class="mermaid-source" data-mermaid="flowchart%20LR%0A%20%20NEXT%5B%22next%20build%20%E9%9D%99%E6%80%81%E9%A2%84%E6%B8%B2%E6%9F%93%22%5D%20--%3E%20STAGE0%5B%22%E9%9D%99%E6%80%81%E5%AF%BC%E5%87%BA%E8%B7%AF%E5%BE%84%E5%BD%92%E4%B8%80%E5%8C%96%20%26%20.nojekyll%22%5D%0A%20%20STAGE0%20--%3E%20STAGE1%5B%22%E5%BA%94%E7%94%A8%E5%B1%82%20JS%20%E8%BD%BB%E9%87%8F%E6%B7%B7%E6%B7%86%20%2B%20%E7%89%88%E6%9D%83%E5%A4%B4%E5%86%99%E5%85%A5%22%5D%0A%20%20STAGE1%20--%3E%20STAGE2%5B%22%E7%BC%96%E8%AF%91%E5%90%8E%20CSS%20%26%20HTML%20%E6%B7%B1%E5%BA%A6%E5%8E%8B%E7%BC%A9%22%5D%0A%20%20STAGE2%20--%3E%20STAGE3%5B%22%E6%B8%85%E7%90%86%20.map%20%E6%BA%90%E7%A0%81%E6%98%A0%E5%B0%84%E8%A1%A8%22%5D"><pre><code>flowchart LR
+  NEXT["next build 静态预渲染"] --> STAGE0["静态导出路径归一化 &#x26; .nojekyll"]
+  STAGE0 --> STAGE1["应用层 JS 轻量混淆 + 版权头写入"]
+  STAGE1 --> STAGE2["编译后 CSS &#x26; HTML 深度压缩"]
+  STAGE2 --> STAGE3["清理 .map 源码映射表"]
+</code></pre></div></div>
+<div class="lumen-callout lumen-callout-important"><div class="lumen-callout-title">IMPORTANT · 重点</div><div class="lumen-callout-body"><p><code>scripts/obfuscate.mjs</code> <strong>只会处理编译产物</strong>（<code>.next/</code> 或 <code>out/</code>），绝不会修改 <code>src/</code> 与 <code>content/</code> 中的源码；并且特意避开了 React / Mermaid / KaTeX 等大型第三方底层依赖，确保在保护你前端业务逻辑与版权声明的同时，页面加载与水合速度几乎无感损耗。</p>
+</div></div>
+<h2 id="三三种免费--自托管部署方案"><span>三、三种免费 / 自托管部署方案</span><a class="lumen-heading-anchor" href="#三三种免费--自托管部署方案" aria-label="Jump to section">#</a></h2>
+<h3 id="方案-agithub-pages-双仓自动部署推荐源码可私密"><span>方案 A：GitHub Pages 双仓自动部署（推荐，源码可私密）</span><a class="lumen-heading-anchor" href="#方案-agithub-pages-双仓自动部署推荐源码可私密" aria-label="Jump to section">#</a></h3>
+<p>Lumen 已内置完整的 <code>.github/workflows/deploy.yml</code> 工作流，支持「私有源码仓 + 公开展示仓」模式：</p>
+<ol>
+<li>将修改好配置的 <code>lumen</code> 仓库推送至你的私有 GitHub 仓库（主分支 <code>main</code>）。</li>
+<li>新建一个公开仓库 <code>&#x3C;你的用户名>.github.io</code> 用于托管静态产物。</li>
+<li>本地生成一对 SSH 部署密钥：<code>ssh-keygen -t ed25519 -C "lumen-deploy" -f lumen_deploy</code>。
+<ul>
+<li>把<strong>公钥</strong> <code>lumen_deploy.pub</code> 添加到 <code>&#x3C;你的用户名>.github.io</code> 的 <code>Settings → Deploy keys</code>（勾选 <strong>Allow write access</strong>）。</li>
+<li>把<strong>私钥</strong> <code>lumen_deploy</code> 添加到私有源码仓的 <code>Settings → Secrets and variables → Actions</code>，名称设为 <code>PAGES_DEPLOY_KEY</code>。</li>
+</ul>
+</li>
+<li>修改 <code>.github/workflows/deploy.yml</code> 中的 <code>external_repository</code>、<code>user_name</code> 与 <code>user_email</code> 为你自己的信息。</li>
+<li>之后每次执行 <code>git push</code>，GitHub Actions 都会自动编译、混淆并推送纯静态页面到你的个人域名，并且每天凌晨定时刷新 GitHub 仓库统计数据。</li>
+</ol>
+<h3 id="方案-bvercel-一键部署最省心"><span>方案 B：Vercel 一键部署（最省心）</span><a class="lumen-heading-anchor" href="#方案-bvercel-一键部署最省心" aria-label="Jump to section">#</a></h3>
+<ol>
+<li>登录 <a href="https://vercel.com">Vercel</a> 并导入你的 <code>lumen</code> 仓库。</li>
+<li>Framework Preset 自动识别为 <strong>Next.js</strong>，Build Command 保持 <code>npm run build</code> 即可。</li>
+<li>点击 <strong>Deploy</strong>，约 40 秒后自动分配 HTTPS 域名并自动生效 <code>next.config.ts</code> 中的 7 项企业级安全响应头与 <code>immutable</code> 图片缓存策略。</li>
+</ol>
+<h3 id="方案-c自有云服务器nodejs--pm2--nginx"><span>方案 C：自有云服务器（Node.js + PM2 + Nginx）</span><a class="lumen-heading-anchor" href="#方案-c自有云服务器nodejs--pm2--nginx" aria-label="Jump to section">#</a></h3>
+<div class="lumen-code-window" data-lang="BASH"><div class="lumen-code-header"><div class="lumen-code-dots"><span></span><span></span><span></span></div><span class="lumen-code-lang">BASH</span><button type="button" class="lumen-code-copy-btn">Copy</button></div><pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 拉取代码并构建</span>
+git <span class="hljs-built_in">clone</span> https://github.com/JayHrn/lumen.git &#x26;&#x26; <span class="hljs-built_in">cd</span> lumen
+npm ci &#x26;&#x26; npm run build
+
+<span class="hljs-comment"># 2. 使用 PM2 守护运行在 3000 端口</span>
+pm2 start npm --name <span class="hljs-string">"lumen"</span> -- start
+pm2 save
+</code></pre></div>
+<p>随后在 Nginx 中配置 <code>proxy_pass http://127.0.0.1:3000;</code> 并开启 HTTPS 与 Brotli/Gzip 压缩即可。</p>
+<h2 id="四上线前-seo-与体检核对清单"><span>四、上线前 SEO 与体检核对清单</span><a class="lumen-heading-anchor" href="#四上线前-seo-与体检核对清单" aria-label="Jump to section">#</a></h2>
+<p>部署完成后，建议依次在浏览器中打开以下几个内置端点，确认全站 SEO 与 AI 检索（GEO）配置均已就绪：</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" checked disabled aria-label="已完成任务"> <code>/sitemap.xml</code> — 确认所有文章与 <code>/page/*.html</code> 路由均已自动收录且域名正确。</li>
+<li class="task-list-item"><input type="checkbox" checked disabled aria-label="已完成任务"> <code>/feed.xml</code> — 确认 RSS 2.0 订阅源标题、作者邮箱与最新文章条目无误。</li>
+<li class="task-list-item"><input type="checkbox" checked disabled aria-label="已完成任务"> <code>/llms.txt</code> — 确认 AI 搜索引擎可读的结构化个人简介与文章目录已生效。</li>
+<li class="task-list-item"><input type="checkbox" checked disabled aria-label="已完成任务"> <code>/opengraph-image</code> — 确认分享到微信、Twitter / X 或 Discord 时的 <code>1200×630</code> 预览卡片显示正常。</li>
+<li class="task-list-item"><input type="checkbox" checked disabled aria-label="已完成任务"> <code>/404</code> — 随机输入一个不存在的链接，欣赏 Lumen 专属的光学透镜 404 导览页。</li>
+</ul>
+<h2 id="五开源协议与版权说明"><span>五、开源协议与版权说明</span><a class="lumen-heading-anchor" href="#五开源协议与版权说明" aria-label="Jump to section">#</a></h2>
+<p><strong>Lumen</strong> 主题代码由 <strong>JayHrn</strong> 独立设计与维护，遵循 <code>MIT License</code>；个人原创文字与摄影素材默认遵循 <code>CC BY-NC-SA 4.0</code>。在使用、二次创作或公开部署 Lumen 时，请保留源码中的版权声明及页脚处的 <code>Lumen</code> 主题署名链接——这是对独立设计与开源精神最温柔的回馈。</p>
+<p>祝你在自己的数字花园里，<strong>循光写码，向远而行</strong>。</p>14:["$","main",null,{"className":"relative z-10 min-h-screen","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$1e"}}],["$","$L1f",null,{"site":{"name":"JayHrn","avatarUrl":"/images/avatar.jpg","mottoSecondary":{"zh":"循光写码，向远而行","en":"Crafting Systems, Tracing Light."},"license":"CC BY-NC-SA 4.0","reward":{"title":{"zh":"请我喝杯咖啡","en":"Buy Me a Coffee"},"subtitle":{"zh":"如果这篇文章为你带来了一点启发，欢迎随心赞赏，感谢每一份温暖鼓励。","en":"If this article sparked an idea or saved you time, thank you for your kind support."},"wechatQr":"/images/reward-wechat.png","alipayQr":"/images/reward-alipay.png"}},"post":{"abbrlink":"d9f05e62","slug":"d9f05e62.html","url":"/posts/d9f05e62.html","title":"Lumen 新手入门（三）：液态玻璃质感调优、代码保护与免费上线部署指南","date":"2027-01-02 15:40:00","updated":"2027-01-02 15:40:00","category":"Lumen 教程","tags":["Lumen","新手教程","液态玻璃","部署指南"],"summary":"从定制 lumen-* 液态玻璃光学样式与品牌色板，到理解混淆压缩构建链路，最后带你用 GitHub Pages、Vercel 或自托管服务器完成零门槛上线。","wordCount":1169,"readingMinutes":4,"searchExcerpt":"","html":"$20","toc":[{"id":"一认识-lumen--模块化样式引擎","text":"一、认识 lumen-* 模块化样式引擎","level":2},{"id":"如何微调液态玻璃通透度与边缘高光","text":"如何微调液态玻璃通透度与边缘高光？","level":3},{"id":"增改主题强调色板","text":"增改主题强调色板","level":3},{"id":"二理解三条构建命令与客户端保护机制","text":"二、理解三条构建命令与客户端保护机制","level":2},{"id":"三三种免费--自托管部署方案","text":"三、三种免费 / 自托管部署方案","level":2},{"id":"方案-agithub-pages-双仓自动部署推荐源码可私密","text":"方案 A：GitHub Pages 双仓自动部署（推荐，源码可私密）","level":3},{"id":"方案-bvercel-一键部署最省心","text":"方案 B：Vercel 一键部署（最省心）","level":3},{"id":"方案-c自有云服务器nodejs--pm2--nginx","text":"方案 C：自有云服务器（Node.js + PM2 + Nginx）","level":3},{"id":"四上线前-seo-与体检核对清单","text":"四、上线前 SEO 与体检核对清单","level":2},{"id":"五开源协议与版权说明","text":"五、开源协议与版权说明","level":2}],"rawMarkdown":""},"prevPost":null,"nextPost":{"abbrlink":"c4d81a3f","slug":"c4d81a3f.html","url":"/posts/c4d81a3f.html","title":"Lumen 新手入门（二）：Markdown 写作进阶、永久短链与独立 YAML 子页定制","date":"2027-01-02 10:20:00","updated":"2027-01-02 17:45:00","category":"Lumen 教程","tags":["Lumen","新手教程","Markdown","独立页面"],"summary":"手把手掌握 Lumen 的完整创作工作流：一键生成 8 位永久短链文章、精通全部增强 Markdown 排版语法，并用纯 YAML 零代码打造友人墙、碎碎念与自定义子页。","wordCount":1012,"readingMinutes":4,"searchExcerpt":""},"relatedPosts":[{"abbrlink":"c4d81a3f","slug":"c4d81a3f.html","url":"/posts/c4d81a3f.html","title":"Lumen 新手入门（二）：Markdown 写作进阶、永久短链与独立 YAML 子页定制","date":"2027-01-02 10:20:00","updated":"2027-01-02 17:45:00","category":"Lumen 教程","tags":"$14:props:children:1:props:nextPost:tags","summary":"手把手掌握 Lumen 的完整创作工作流：一键生成 8 位永久短链文章、精通全部增强 Markdown 排版语法，并用纯 YAML 零代码打造友人墙、碎碎念与自定义子页。","wordCount":1012,"readingMinutes":4,"searchExcerpt":""},{"abbrlink":"b7e24c10","slug":"b7e24c10.html","url":"/posts/b7e24c10.html","title":"Lumen 新手入门（一）：从克隆启动到 10 分钟配好你的个人主页","date":"2027-01-01 20:15:00","updated":"2027-01-02 17:35:00","category":"Lumen 教程","tags":["Lumen","新手教程","YAML 配置","快速上手"],"summary":"面向第一次拿到 Lumen 主题的新手：手把手带你完成环境准备、本地 3000 端口启动、头像与标语替换，以及全套 YAML 个人档案配置。","wordCount":1001,"readingMinutes":4,"searchExcerpt":""}]}],"$L21"]}]
+21:["$","$Ld",null,{"site":{"name":"JayHrn","email":"jayhrne@gmail.com","githubUrl":"https://github.com/JayHrn","siteLaunchDate":"2022-06-05T00:00:00+08:00","license":"CC BY-NC-SA 4.0","themeName":"Lumen","themeUrl":"https://jayhrn.github.io","siteUrl":"https://jayhrn.github.io","footerBadge":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:children:props:children:5:props:notFound:0:props:children:1:props:site:footerBadge","location":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:children:props:children:5:props:notFound:0:props:children:1:props:site:location","footer":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:children:props:children:5:props:notFound:0:props:children:1:props:site:footer"},"showContactCard":false}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#f5f5f7"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#000000"}]]
+16:null
+22:I[80622,[],"IconMark"]
+18:{"metadata":[["$","title","0",{"children":"Lumen 新手入门（三）：液态玻璃质感调优、代码保护与免费上线部署指南 — JayHrn"}],["$","meta","1",{"name":"description","content":"从定制 lumen-* 液态玻璃光学样式与品牌色板，到理解混淆压缩构建链路，最后带你用 GitHub Pages、Vercel 或自托管服务器完成零门槛上线。"}],["$","link","2",{"rel":"author","href":"https://jayhrn.github.io"}],["$","meta","3",{"name":"author","content":"韩健"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"generator","content":"Lumen Theme v2.2.0 by JayHrn (https://github.com/JayHrn/lumen)"}],["$","meta","6",{"name":"keywords","content":"Lumen 教程,Lumen,新手教程,液态玻璃,部署指南,JayHrn"}],["$","meta","7",{"name":"creator","content":"JayHrn"}],["$","meta","8",{"name":"publisher","content":"JayHrn"}],["$","meta","9",{"name":"robots","content":"index, follow"}],["$","meta","10",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","meta","11",{"name":"lumen-theme","content":"Lumen v2.2.0"}],["$","meta","12",{"name":"lumen-author","content":"JayHrn"}],["$","meta","13",{"name":"lumen-repository","content":"https://github.com/JayHrn/lumen"}],["$","meta","14",{"name":"copyright","content":"Copyright © 2022–2027 JayHrn. Theme Lumen crafted by JayHrn."}],["$","link","15",{"rel":"canonical","href":"https://jayhrn.github.io/posts/d9f05e62.html"}],["$","meta","16",{"property":"og:title","content":"Lumen 新手入门（三）：液态玻璃质感调优、代码保护与免费上线部署指南"}],["$","meta","17",{"property":"og:description","content":"从定制 lumen-* 液态玻璃光学样式与品牌色板，到理解混淆压缩构建链路，最后带你用 GitHub Pages、Vercel 或自托管服务器完成零门槛上线。"}],["$","meta","18",{"property":"og:url","content":"https://jayhrn.github.io/posts/d9f05e62.html"}],["$","meta","19",{"property":"og:type","content":"article"}],["$","meta","20",{"property":"article:published_time","content":"2027-01-02T15:40:00+08:00"}],["$","meta","21",{"property":"article:modified_time","content":"2027-01-02T15:40:00+08:00"}],["$","meta","22",{"property":"article:author","content":"韩健"}],["$","meta","23",{"property":"article:tag","content":"Lumen"}],["$","meta","24",{"property":"article:tag","content":"新手教程"}],["$","meta","25",{"property":"article:tag","content":"液态玻璃"}],["$","meta","26",{"property":"article:tag","content":"部署指南"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:title","content":"Lumen 新手入门（三）：液态玻璃质感调优、代码保护与免费上线部署指南"}],["$","meta","29",{"name":"twitter:description","content":"从定制 lumen-* 液态玻璃光学样式与品牌色板，到理解混淆压缩构建链路，最后带你用 GitHub Pages、Vercel 或自托管服务器完成零门槛上线。"}],["$","link","30",{"rel":"icon","href":"/icon.png?a9504773691d0c78","type":"image/png","sizes":"192x192"}],["$","link","31",{"rel":"apple-touch-icon","href":"/apple-icon.png?f78a421439e5583a","type":"image/png","sizes":"180x180"}],["$","$L22","32",{}]],"error":null,"digest":"$undefined"}
+1d:"$18:metadata"

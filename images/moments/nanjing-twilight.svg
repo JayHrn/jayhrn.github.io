@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c3e6b"/>
+      <stop offset="38%" stop-color="#8b5e83"/>
+      <stop offset="72%" stop-color="#f29f6d"/>
+      <stop offset="100%" stop-color="#ffd79d"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="62%" cy="62%" r="24%">
+      <stop offset="0%" stop-color="#fff9e6"/>
+      <stop offset="45%" stop-color="#ffd586" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f29f6d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lake" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f4ad7e" stop-opacity="0.92"/>
+      <stop offset="48%" stop-color="#7c5b82" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#222b45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="496" cy="310" r="145" fill="url(#sun)"/>
+  <circle cx="496" cy="310" r="36" fill="#fff7dd" opacity="0.95"/>
+  <!-- Zijin Mountain distant ridges -->
+  <path d="M0 326 Q115 246 240 288 T520 264 T800 294 L800 340 L0 340 Z" fill="#4f4168" opacity="0.65"/>
+  <path d="M0 335 Q180 282 350 315 T690 296 L800 318 L800 345 L0 345 Z" fill="#31294a" opacity="0.88"/>
+  <!-- City skyline subtle hints -->
+  <g fill="#23203d" opacity="0.85">
+    <rect x="612" y="274" width="16" height="66" rx="2"/>
+    <rect x="634" y="252" width="14" height="88" rx="2"/>
+    <polygon points="641,234 638,252 644,252"/>
+    <rect x="656" y="286" width="18" height="54" rx="2"/>
+    <rect x="682" y="294" width="22" height="46" rx="2"/>
+  </g>
+  <!-- Xuanwu Lake reflections -->
+  <rect y="338" width="800" height="162" fill="url(#lake)"/>
+  <g fill="#ffe8b3" opacity="0.5">
+    <rect x="456" y="352" width="82" height="4" rx="2"/>
+    <rect x="440" y="366" width="112" height="3.5" rx="2"/>
+    <rect x="466" y="381" width="64" height="3" rx="2"/>
+    <rect x="450" y="396" width="90" height="2.5" rx="2"/>
+    <rect x="472" y="414" width="46" height="2" rx="1"/>
+  </g>
+  <!-- Foreground willow branch silhouette -->
+  <path d="M0 500 Q70 430 140 460 Q220 492 310 500 Z" fill="#181b2e"/>
+  <text x="34" y="468" fill="#ffffff" opacity="0.72" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif" font-size="14" letter-spacing="2">NANJING · XUANWU TWILIGHT</text>
+</svg>

@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/data/
+
+Host: https://jayhrn.github.io
+Sitemap: https://jayhrn.github.io/sitemap.xml

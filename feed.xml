@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JayHrn — 循光写码，向远而行</title>
+    <link>https://jayhrn.github.io</link>
+    <description>JayHrn（韩健）的个人主页与技术博客：分享 Java/Go 高并发后端架构、Kubernetes 云原生调度、LangGraph/MCP/RAG AI 应用工程与生活拾光。</description>
+    <language>zh-CN</language>
+    <generator>Lumen Theme v2.2.0 by JayHrn (https://github.com/JayHrn/lumen)</generator>
+    <copyright>© 2022 – 2027 JayHrn · CC BY-NC-SA 4.0</copyright>
+    <managingEditor>jayhrne@gmail.com (JayHrn)</managingEditor>
+    <ttl>60</ttl>
+    <image>
+      <url>https://jayhrn.github.io/images/avatar.jpg</url>
+      <title>JayHrn</title>
+      <link>https://jayhrn.github.io</link>
+    </image>
+    <atom:link href="https://jayhrn.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 02 Jan 2027 10:02:27 GMT</lastBuildDate>
+    <item>
+      <title>Lumen 新手入门（三）：液态玻璃质感调优、代码保护与免费上线部署指南</title>
+      <link>https://jayhrn.github.io/posts/d9f05e62.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/d9f05e62.html</guid>
+      <pubDate>Sat, 02 Jan 2027 07:40:00 GMT</pubDate>
+      <description>从定制 lumen-* 液态玻璃光学样式与品牌色板，到理解混淆压缩构建链路，最后带你用 GitHub Pages、Vercel 或自托管服务器完成零门槛上线。</description>
+      <category>Lumen 教程</category>
+      <category>Lumen</category>
+      <category>新手教程</category>
+      <category>液态玻璃</category>
+      <category>部署指南</category>
+    </item>
+    <item>
+      <title>Lumen 新手入门（二）：Markdown 写作进阶、永久短链与独立 YAML 子页定制</title>
+      <link>https://jayhrn.github.io/posts/c4d81a3f.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/c4d81a3f.html</guid>
+      <pubDate>Sat, 02 Jan 2027 02:20:00 GMT</pubDate>
+      <description>手把手掌握 Lumen 的完整创作工作流：一键生成 8 位永久短链文章、精通全部增强 Markdown 排版语法，并用纯 YAML 零代码打造友人墙、碎碎念与自定义子页。</description>
+      <category>Lumen 教程</category>
+      <category>Lumen</category>
+      <category>新手教程</category>
+      <category>Markdown</category>
+      <category>独立页面</category>
+    </item>
+    <item>
+      <title>Lumen 新手入门（一）：从克隆启动到 10 分钟配好你的个人主页</title>
+      <link>https://jayhrn.github.io/posts/b7e24c10.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/b7e24c10.html</guid>
+      <pubDate>Fri, 01 Jan 2027 12:15:00 GMT</pubDate>
+      <description>面向第一次拿到 Lumen 主题的新手：手把手带你完成环境准备、本地 3000 端口启动、头像与标语替换，以及全套 YAML 个人档案配置。</description>
+      <category>Lumen 教程</category>
+      <category>Lumen</category>
+      <category>新手教程</category>
+      <category>YAML 配置</category>
+      <category>快速上手</category>
+    </item>
+    <item>
+      <title>Lumen 主题设计与配置手记：一座安静而克制的数字花园</title>
+      <link>https://jayhrn.github.io/posts/a1c8e402.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/a1c8e402.html</guid>
+      <pubDate>Wed, 30 Dec 2026 12:30:00 GMT</pubDate>
+      <description>记录自研主题 Lumen 的视觉哲学、全 YAML 配置体系、Markdown 排版特性，以及从私有源码仓库自动编译发布到 GitHub Pages 的完整流转方式。</description>
+      <category>站点手记</category>
+      <category>Lumen</category>
+      <category>配置指南</category>
+      <category>设计美学</category>
+      <category>Markdown</category>
+    </item>
+    <item>
+      <title>岁末冬晴：在玄武湖畔等一场橘色日落</title>
+      <link>https://jayhrn.github.io/posts/b4f2d819.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/b4f2d819.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:52:06 GMT</pubDate>
+      <description>十二月末的南京格外清朗。沿着玄武湖走完一整个傍晚，看紫金山的剪影沉入橘粉色晚霞，听风把一年的喧嚣轻轻合上。</description>
+      <category>城南旧事</category>
+      <category>南京</category>
+      <category>散文</category>
+      <category>冬日</category>
+      <category>光影</category>
+    </item>
+    <item>
+      <title>雨落江南时，石板路会记住脚步声</title>
+      <link>https://jayhrn.github.io/posts/c7e9a314.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/c7e9a314.html</guid>
+      <pubDate>Fri, 25 Dec 2026 08:12:40 GMT</pubDate>
+      <description>一场不紧不慢的江南细雨，把青石板洗出温润的哑光。清晨走过无人的石桥，听见屋檐滴水、摇橹轻响与早点铺腾起的热气。</description>
+      <category>行路散记</category>
+      <category>江南</category>
+      <category>游记</category>
+      <category>细雨</category>
+      <category>古镇</category>
+    </item>
+    <item>
+      <title>深夜绿皮车与窗外流动的灯火</title>
+      <link>https://jayhrn.github.io/posts/d2a6f508.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/d2a6f508.html</guid>
+      <pubDate>Tue, 22 Dec 2026 15:48:19 GMT</pubDate>
+      <description>在高铁把距离压缩成几个小时的时代，偶尔坐一趟慢悠悠的夜车，隔着微凉的车窗看荒原、小站与远方亮着灯的窗口。</description>
+      <category>远行拾光</category>
+      <category>夜车</category>
+      <category>远行</category>
+      <category>随笔</category>
+      <category>旅途</category>
+    </item>
+    <item>
+      <title>关于慢下来：一杯手冲、半本旧书与午后斜阳</title>
+      <link>https://jayhrn.github.io/posts/e5b1c927.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/e5b1c927.html</guid>
+      <pubDate>Sat, 19 Dec 2026 07:30:12 GMT</pubDate>
+      <description>当日常被密密麻麻的提醒和消息切碎，给自己留出一个不设目标的下午：听热水注入滤杯，翻几页泛黄的书页，看阳光在地板上挪动两尺。</description>
+      <category>生活美学</category>
+      <category>慢生活</category>
+      <category>咖啡</category>
+      <category>阅读</category>
+      <category>日常</category>
+    </item>
+    <item>
+      <title>西湖的雾，总在黄昏前轻轻散开</title>
+      <link>https://jayhrn.github.io/posts/f8d3b416.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/f8d3b416.html</guid>
+      <pubDate>Wed, 16 Dec 2026 10:25:30 GMT</pubDate>
+      <description>关于杭州与西湖的绵长记忆：薄雾里的湖堤、暮色中亮起的雷峰塔影，以及沿着北山街一路吹过来的湿润晚风。</description>
+      <category>行路散记</category>
+      <category>杭州</category>
+      <category>西湖</category>
+      <category>游记</category>
+      <category>暮色</category>
+    </item>
+    <item>
+      <title>山城夜色：立体的雾、梯坎与江面汽笛</title>
+      <link>https://jayhrn.github.io/posts/91c4e725.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/91c4e725.html</guid>
+      <pubDate>Sun, 13 Dec 2026 15:10:45 GMT</pubDate>
+      <description>在重庆，地图上的平面距离常常失效。穿过忽上忽下的石梯、跨江大桥的灯海与低沉的轮渡汽笛，记住一座立体而热烈的城市。</description>
+      <category>远行拾光</category>
+      <category>重庆</category>
+      <category>山城</category>
+      <category>夜色</category>
+      <category>游记</category>
+    </item>
+    <item>
+      <title>器物与留白：从景德镇青瓷到屏幕里的微光</title>
+      <link>https://jayhrn.github.io/posts/7a4e2c61.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/7a4e2c61.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:42:08 GMT</pubDate>
+      <description>站在景德镇的老窑址与手作市集前，细看一只素面青瓷杯的釉色与弧度。原来真正耐看的设计，无论在泥土里还是屏幕中，都懂得为目光留出呼吸的余地。</description>
+      <category>美学随笔</category>
+      <category>景德镇</category>
+      <category>器物</category>
+      <category>留白</category>
+      <category>设计</category>
+    </item>
+    <item>
+      <title>那些没寄出的明信片，和留在风里的名字</title>
+      <link>https://jayhrn.github.io/posts/63b8d194.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/63b8d194.html</guid>
+      <pubDate>Sat, 05 Dec 2026 14:06:15 GMT</pubDate>
+      <description>整理抽屉时翻出一叠从不同城市带回来的明信片：有些写满背面却忘了贴邮票，有些还留着空白。纸页微卷，却封存着一路走来最诚恳的片刻。</description>
+      <category>书信与诗</category>
+      <category>书信</category>
+      <category>记忆</category>
+      <category>散文</category>
+      <category>旧友</category>
+    </item>
+    <item>
+      <title>携秋水揽星河：在喧嚣年代守住一方安静</title>
+      <link>https://jayhrn.github.io/posts/49f5c201.html</link>
+      <guid isPermaLink="true">https://jayhrn.github.io/posts/49f5c201.html</guid>
+      <pubDate>Wed, 02 Dec 2026 13:18:24 GMT</pubDate>
+      <description>「携秋水揽星河，心怀热爱，即使岁月荒芜，亦能奔山赴海。」写给这座文字空间的开篇序言，也写给所有在快节奏里依然相信温柔与远方的时刻。</description>
+      <category>书信与诗</category>
+      <category>随笔</category>
+      <category>独处</category>
+      <category>星河</category>
+      <category>序言</category>
+    </item>
+  </channel>
+</rss>
